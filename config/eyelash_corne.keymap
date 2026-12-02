@@ -138,7 +138,7 @@
 
         comma_pinky {
             bindings = <&kp COMMA>;
-            key-positions = <29 30>;
+            key-positions = <30 32>;
             layers = <1>;
         };
 
