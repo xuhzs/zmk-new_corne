@@ -359,7 +359,7 @@ combos:
 - p: [31, 30]
   k: $$mdi:keyboard-esc$$
   l: [PINKY]
-- p: [30, 32]
+- p: [31, 32]
   k: {t: ',', s: <}
   l: [PINKY]
 - p: [38, 39]
