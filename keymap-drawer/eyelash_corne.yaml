@@ -49,46 +49,46 @@ layers:
   - {t: '$$mdi:backspace$$', h: NUM}
   - {t: '$$mdi:apple-keyboard-shift$$', h: '$$mdi:gesture-tap-hold$$'}
   - $$mdi:apple-keyboard-option$$
-  Gallium:
-  - $$mdi:backspace-reverse-outline$$
-  - B
-  - L
-  - D
-  - C
-  - V
+  PINKY:
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - Q
+  - W
+  - E
+  - R
+  - T
   - {t: '$$mdi:menu-up$$', s: '$$mdi:mouse$$'}
-  - J
   - Y
-  - O
   - U
+  - I
+  - O
   - {t: ;, s: ':'}
   - {t: BASE, h: toggle}
   - $$mdi:apple-keyboard-caps$$
-  - {t: N, h: '$$mdi:apple-keyboard-option$$'}
-  - {t: R, h: LGUI}
-  - {t: T, h: '$$mdi:apple-keyboard-control$$'}
-  - {t: S, h: '$$mdi:apple-keyboard-shift$$'}
+  - {t: A, h: '$$mdi:apple-keyboard-option$$'}
+  - {t: S, h: LGUI}
+  - {t: D, h: '$$mdi:apple-keyboard-control$$'}
+  - {t: F, h: '$$mdi:apple-keyboard-shift$$'}
   - G
   - {t: '$$mdi:menu-left$$', s: '$$mdi:mouse$$'}
   - '&mmv MCLK'
   - {t: '$$mdi:menu-right$$', s: '$$mdi:mouse$$'}
-  - P
-  - {t: H, h: '$$mdi:apple-keyboard-shift$$'}
-  - {t: A, h: '$$mdi:apple-keyboard-control$$'}
-  - {t: E, h: '$$mdi:apple-keyboard-command$$'}
-  - {t: I, h: '$$mdi:apple-keyboard-option$$'}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - H
+  - {t: J, h: '$$mdi:apple-keyboard-shift$$'}
+  - {t: K, h: '$$mdi:apple-keyboard-control$$'}
+  - {t: L, h: '$$mdi:apple-keyboard-command$$'}
+  - {t: P, h: '$$mdi:apple-keyboard-option$$'}
+  - $$mdi:apple-keyboard-shift$$
   - {t: BASE, h: toggle}
-  - X
-  - Q
-  - M
-  - {t: W, h: '$$mdi:apple-keyboard-option$$'}
   - Z
+  - X
+  - C
+  - {t: V, h: '$$mdi:apple-keyboard-option$$'}
+  - B
   - $$mdi:volume-off$$
   - {t: '$$mdi:menu-down$$', s: '$$mdi:mouse$$'}
-  - K
-  - {t: F, h: '$$mdi:apple-keyboard-option$$'}
-  - {t: ',', s: <}
+  - N
+  - {t: M, h: '$$mdi:apple-keyboard-option$$'}
+  - P
   - {t: ., s: '>'}
   - {t: /, s: '?'}
   - NUM
@@ -97,7 +97,7 @@ layers:
   - {t: '$$mdi:keyboard-space$$', h: SYM}
   - {t: '$$mdi:backspace$$', h: NUM}
   - {t: '$$mdi:apple-keyboard-shift$$', h: '$$mdi:gesture-tap-hold$$'}
-  - {t: '$$mdi:minus-circle-outline$$', type: none}
+  - $$mdi:apple-keyboard-option$$
   NUM:
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
@@ -209,7 +209,7 @@ layers:
   - F7
   - F6
   - F5
-  - {t: Gallium, h: toggle}
+  - {t: PINKY, h: toggle}
   - {h: '$$mdi:arrow-down-bold$$', s: '$$mdi:bluetooth-connect$$'}
   - $$mdi:apple-keyboard-option$$
   - LGUI
@@ -355,13 +355,16 @@ combos:
   l: [BASE]
 - p: [1, 15, 29]
   k: '&soft_off'
-  l: [Gallium]
+  l: [PINKY]
 - p: [31, 30]
   k: $$mdi:keyboard-esc$$
-  l: [Gallium]
+  l: [PINKY]
+- p: [29, 30]
+  k: {t: ',', s: <}
+  l: [PINKY]
 - p: [38, 39]
   k: {t: '$$mdi:keyboard-return$$', type: enter}
-  l: [Gallium]
+  l: [PINKY]
 - p: [37, 39]
   k: '|'
   l: [SYM]
